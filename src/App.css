@@ -139,6 +139,93 @@ textarea:focus-visible {
   to { opacity: 1; transform: translateY(0); }
 }
 
+.interactive-card {
+  position: relative;
+  isolation: isolate;
+  transform-style: preserve-3d;
+  perspective: 900px;
+}
+
+.interactive-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(115deg, transparent 20%, rgba(247, 245, 239, 0.16) 48%, transparent 72%);
+  transform: translateX(-130%);
+  transition: transform 750ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.interactive-card:hover {
+  transform: perspective(900px) translateY(-7px) rotateX(1deg) rotateY(-1deg);
+}
+
+.interactive-card:hover::after {
+  transform: translateX(130%);
+}
+
+.interactive-card img,
+.interactive-card h3,
+.interactive-card p,
+.interactive-card button,
+.interactive-card a {
+  transform: translateZ(12px);
+}
+
+#matcher,
+#services,
+#before-after,
+#work,
+#process,
+#about,
+#location,
+#contact {
+  animation: section-reveal 750ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+#services .interactive-card,
+#work [data-testid^="gallery-item-"] {
+  animation: item-reveal 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+#services .interactive-card:nth-child(2n),
+#work [data-testid^="gallery-item-"]:nth-child(2n) {
+  animation-delay: 90ms;
+}
+
+#services .interactive-card:nth-child(3n),
+#work [data-testid^="gallery-item-"]:nth-child(3n) {
+  animation-delay: 180ms;
+}
+
+@keyframes item-reveal {
+  from { opacity: 0; transform: translateY(22px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes section-reveal {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-card::after,
+  #matcher,
+  #services,
+  #before-after,
+  #work,
+  #process,
+  #about,
+  #location,
+  #contact,
+  #services .interactive-card,
+  #work [data-testid^="gallery-item-"] {
+    animation: none !important;
+  }
+}
+
 @media (max-width: 639px) {
   .interactive-card {
     transform: translateZ(0);
