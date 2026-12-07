@@ -71,6 +71,17 @@ export default function Hero({ onQuickCategory }) {
             Precision polishing and restoration for marble, granite, Kota stone, and mosaic floors across Hyderabad.
           </p>
 
+          <div className="mt-5 flex flex-wrap gap-2" aria-label="Customer benefits">
+            <span className="hero-trust-chip inline-flex min-h-8 items-center gap-2 rounded-full border border-[#F7F5EF]/25 bg-[#242729]/45 px-3 text-[10px] font-bold uppercase tracking-[0.12em] text-[#F7F5EF] backdrop-blur-md">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#C8BBA8] shadow-[0_0_12px_rgba(200,187,168,0.9)]" />
+              Free estimate
+            </span>
+            <span className="hero-trust-chip hero-trust-chip-delay inline-flex min-h-8 items-center gap-2 rounded-full border border-[#F7F5EF]/25 bg-[#242729]/45 px-3 text-[10px] font-bold uppercase tracking-[0.12em] text-[#F7F5EF] backdrop-blur-md">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#C8BBA8] shadow-[0_0_12px_rgba(200,187,168,0.9)]" />
+              Hyderabad service
+            </span>
+          </div>
+
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <a
               href="#matcher"

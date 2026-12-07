@@ -210,7 +210,45 @@ textarea:focus-visible {
   to { opacity: 1; }
 }
 
+@media (min-width: 640px) {
+  .hero-trust-chip {
+    animation: trust-pop 700ms cubic-bezier(0.16, 1, 0.3, 1) 700ms both;
+  }
+
+  .hero-trust-chip-delay {
+    animation-delay: 820ms;
+  }
+
+  .about-photo {
+    animation: about-breathe 14s ease-in-out infinite alternate;
+  }
+}
+
+.benefit-card,
+.process-step {
+  transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
+}
+
+.benefit-card:hover,
+.process-step:hover {
+  transform: translateY(-3px);
+  border-color: rgba(117, 91, 69, 0.55);
+  box-shadow: 0 14px 30px -20px rgba(23, 61, 50, 0.32);
+}
+
+@keyframes trust-pop {
+  from { opacity: 0; transform: translateY(8px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes about-breathe {
+  from { transform: scale(1); }
+  to { transform: scale(1.035); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .hero-trust-chip,
+  .about-photo,
   .interactive-card::after,
   #matcher,
   #services,

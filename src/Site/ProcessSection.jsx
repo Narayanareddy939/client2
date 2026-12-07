@@ -43,10 +43,14 @@ export default function ProcessSection() {
 
           <ol className="space-y-4">
             {PROCESS_STEPS.map((item) => (
-              <li
+              <motion.li
                 key={item.step}
                 data-testid={`process-step-${item.step}`}
-                className="relative flex items-start gap-4 pl-14 sm:gap-5 sm:pl-16"
+                initial={shouldReduceMotion ? false : { opacity: 0, x: 24 }}
+                whileInView={shouldReduceMotion ? undefined : { opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.45 }}
+                transition={{ duration: 0.5, delay: (item.step - 1) * 0.035 }}
+                className="process-step relative flex items-start gap-4 pl-14 sm:gap-5 sm:pl-16"
               >
                 <span className="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#755B45] bg-[#173D32] text-sm font-bold text-[#FAF9F4] sm:h-12 sm:w-12">
                   {item.step}
@@ -55,7 +59,7 @@ export default function ProcessSection() {
                   <h3 className="font-serif text-lg text-[#262D27] sm:text-xl">{item.title}</h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-[#262D27]/80">{item.detail}</p>
                 </div>
-              </li>
+              </motion.li>
             ))}
           </ol>
         </div>

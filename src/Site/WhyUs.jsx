@@ -1,3 +1,4 @@
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Clock3, Gem, Layers3, MessageSquare } from "lucide-react";
 import { Link } from "react-router-dom";
 import { BENEFITS, BUSINESS, MARBLE_SERVICES } from "../data/site";
@@ -5,6 +6,8 @@ import { BENEFITS, BUSINESS, MARBLE_SERVICES } from "../data/site";
 const ICONS = [Layers3, Gem, Clock3, MessageSquare];
 
 export default function WhyUs() {
+  const shouldReduceMotion = useReducedMotion();
+
   return (
     <section id="about" data-testid="why-us-section" className="border-y border-[#E9E4D8] bg-white">
       <div className="mx-auto grid max-w-[1440px] lg:grid-cols-2">
@@ -18,7 +21,7 @@ export default function WhyUs() {
             alt="Illustrative polished marble staircase and lobby interior"
             loading="lazy"
             decoding="async"
-            className="h-full w-full object-cover"
+            className="about-photo h-full w-full object-cover"
           />
           <span className="absolute bottom-4 left-4 rounded-full bg-[#173D32]/90 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#FAF9F4]">
             Illustrative stone interior
@@ -37,7 +40,13 @@ export default function WhyUs() {
             and mosaic floors across residential and commercial spaces.
           </p>
 
-          <div className="mt-6 grid grid-cols-3 gap-2.5">
+          <motion.div
+            initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
+            whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.55 }}
+            className="proof-grid mt-6 grid grid-cols-3 gap-2.5"
+          >
             <div className="rounded-xl border border-[#E9E4D8] bg-white p-3 text-center">
               <p className="text-xs font-bold text-[#173D32]">Shaikpet</p>
               <p className="mt-0.5 text-[11px] text-[#262D27]/75">Hyderabad</p>
@@ -52,19 +61,26 @@ export default function WhyUs() {
               </a>
               <p className="mt-0.5 text-[11px] text-[#262D27]/75">Direct Phone</p>
             </div>
-          </div>
+          </motion.div>
 
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             {BENEFITS.map(({ title, text }, idx) => {
               const Icon = ICONS[idx % ICONS.length];
               return (
-                <div key={title} className="rounded-xl border border-[#E9E4D8] bg-white p-4">
+                <motion.div
+                  key={title}
+                  initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
+                  whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.45 }}
+                  transition={{ duration: 0.45, delay: idx * 0.08 }}
+                  className="benefit-card rounded-xl border border-[#E9E4D8] bg-white p-4"
+                >
                   <div className="flex items-center gap-2 text-sm font-semibold text-[#173D32]">
                     <Icon className="h-4 w-4 shrink-0 text-[#755B45]" aria-hidden="true" />
                     <span>{title}</span>
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-[#262D27]/80">{text}</p>
-                </div>
+                </motion.div>
               );
             })}
           </div>
