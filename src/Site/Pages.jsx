@@ -38,7 +38,7 @@ export function AboutPage() {
             className="aspect-[16/10] w-full rounded-2xl border border-[#E9E4D8] object-cover shadow-md"
           />
           <div>
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265]">
               About {BUSINESS.name}
             </p>
             <h2 className="mt-3 font-serif text-3xl leading-tight text-[#262D27] sm:text-4xl lg:text-5xl">
@@ -55,13 +55,13 @@ export function AboutPage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
                 to="/contact"
-                className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#755B45] px-6 text-sm font-semibold text-[#FAF9F4] hover:bg-[#5E4836]"
+                className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#9B8265] px-6 text-sm font-semibold text-[#FAF9F4] hover:bg-[#80694F]"
               >
                 Request an Estimate <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 to="/services"
-                className="inline-flex min-h-12 items-center gap-2 rounded-full border border-[#173D32] px-6 text-sm font-semibold text-[#173D32] hover:bg-[#173D32] hover:text-[#FAF9F4]"
+                className="inline-flex min-h-12 items-center gap-2 rounded-full border border-[#242729] px-6 text-sm font-semibold text-[#242729] hover:bg-[#242729] hover:text-[#FAF9F4]"
               >
                 Explore {MARBLE_SERVICES.length} Services
               </Link>
@@ -73,7 +73,7 @@ export function AboutPage() {
       <section className="border-y border-[#E9E4D8] bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="mx-auto max-w-[1440px]">
           <div className="mb-8 text-center">
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45]">How We Work</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265]">How We Work</p>
             <h2 className="mt-2 font-serif text-3xl text-[#262D27] sm:text-4xl">Care in every detail.</h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -84,8 +84,8 @@ export function AboutPage() {
                   key={title}
                   className="rounded-2xl border border-[#E9E4D8] bg-[#FAF9F4] p-5 shadow-sm"
                 >
-                  <Icon className="h-6 w-6 text-[#755B45]" strokeWidth={1.6} aria-hidden="true" />
-                  <h3 className="mt-4 font-serif text-xl text-[#173D32]">{title}</h3>
+                  <Icon className="h-6 w-6 text-[#9B8265]" strokeWidth={1.6} aria-hidden="true" />
+                  <h3 className="mt-4 font-serif text-xl text-[#242729]">{title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#262D27]/80">{text}</p>
                 </article>
               );
@@ -128,40 +128,40 @@ export function PrivacyPolicyPage() {
       <PageIntro title="Privacy Policy" crumb="Privacy Policy" />
       <section className="bg-[#FAF9F4] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="mx-auto max-w-3xl space-y-6 rounded-2xl border border-[#E9E4D8] bg-white p-6 text-sm leading-7 text-[#262D27] shadow-sm sm:p-10">
-          <h2 className="font-serif text-2xl text-[#173D32]">1. Overview</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">1. Overview</h2>
           <p>
             This website is operated for <strong>{BUSINESS.name}</strong> in {BUSINESS.serviceArea}. It is an
             informational brochure and enquiry website with no backend server database, no user accounts, and no
             server-side storage of your form inputs.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#173D32]">2. Information You Share</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">2. Information You Share</h2>
           <p>
             When you use the Stone Matcher or Contact Enquiry composer, details such as your name, mobile number,
             optional email address, selected service, approximate floor area, and message are formatted locally in your
             browser into a WhatsApp message link (<code>{BUSINESS.whatsappUrl}</code>). Nothing is saved to a database
             or transmitted unless you choose to press Send inside WhatsApp, call {BUSINESS.phoneDisplay}, or email{" "}
-            <a href={`mailto:${BUSINESS.email}`} className="font-semibold text-[#173D32] underline">
+            <a href={`mailto:${BUSINESS.email}`} className="font-semibold text-[#242729] underline">
               {BUSINESS.email}
             </a>
             .
           </p>
 
-          <h2 className="font-serif text-2xl text-[#173D32]">3. Cookies, Analytics &amp; Third-Party Links</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">3. Cookies, Analytics &amp; Third-Party Links</h2>
           <p>
             This website does not set advertising cookies or tracking pixels. Clicking external links — such as
             WhatsApp, Google Maps, or Instagram ({BUSINESS.instagramHandle}) — takes you to
             third-party platforms governed by their own privacy policies.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#173D32]">4. Contact for Privacy Questions</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">4. Contact for Privacy Questions</h2>
           <p>
             If you have any questions about how your enquiry details are handled, please contact {BUSINESS.name} at{" "}
-            <a href={BUSINESS.phoneHref} className="font-semibold text-[#173D32] underline">
+            <a href={BUSINESS.phoneHref} className="font-semibold text-[#242729] underline">
               {BUSINESS.phoneDisplay}
             </a>{" "}
             or{" "}
-            <a href={`mailto:${BUSINESS.email}`} className="font-semibold text-[#173D32] underline">
+            <a href={`mailto:${BUSINESS.email}`} className="font-semibold text-[#242729] underline">
               {BUSINESS.email}
             </a>
             .
@@ -178,7 +178,7 @@ export function TermsPage() {
       <PageIntro title="Terms & Conditions" crumb="Terms & Conditions" />
       <section className="bg-[#FAF9F4] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="mx-auto max-w-3xl space-y-6 rounded-2xl border border-[#E9E4D8] bg-white p-6 text-sm leading-7 text-[#262D27] shadow-sm sm:p-10">
-          <h2 className="font-serif text-2xl text-[#173D32]">1. Informational Guides &amp; Estimates</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">1. Informational Guides &amp; Estimates</h2>
           <p>
             Service descriptions, finish previews, and the Stone Matcher tool on this website are provided as general
             informational guides only. They do not diagnose stone composition or replace an in-person floor inspection.
@@ -186,23 +186,23 @@ export function TermsPage() {
             after inspection.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#173D32]">2. Illustrative Imagery</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">2. Illustrative Imagery</h2>
           <p>
             Stone photographs, finish previews, and before-and-after sliders on this website are illustrative concept
             visuals showing general stone finishes. Actual results vary based on stone type, existing scratches, stains,
             and prior treatments.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#173D32]">3. WhatsApp Enquiries</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">3. WhatsApp Enquiries</h2>
           <p>
             Using the enquiry composer prepares a WhatsApp message on your device; your enquiry is sent only when you
             press Send inside WhatsApp. Scheduling and site visits in Hyderabad are subject to availability.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#173D32]">4. Business Contact</h2>
+          <h2 className="font-serif text-2xl text-[#242729]">4. Business Contact</h2>
           <p>
             {BUSINESS.name}, {BUSINESS.fullAddress}. Phone: {BUSINESS.phoneDisplay}. Email:{" "}
-            <a href={`mailto:${BUSINESS.email}`} className="font-semibold text-[#173D32] underline">
+            <a href={`mailto:${BUSINESS.email}`} className="font-semibold text-[#242729] underline">
               {BUSINESS.email}
             </a>
             .
@@ -222,13 +222,13 @@ export function NotFoundPage() {
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link
             to="/"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#173D32] px-6 text-sm font-semibold text-[#FAF9F4]"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#242729] px-6 text-sm font-semibold text-[#FAF9F4]"
           >
             Return Home <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
             to="/services"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#173D32] px-6 text-sm font-semibold text-[#173D32]"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#242729] px-6 text-sm font-semibold text-[#242729]"
           >
             Browse Services
           </Link>

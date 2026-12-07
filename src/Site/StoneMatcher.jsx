@@ -44,8 +44,8 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
       <div className="mx-auto max-w-[1440px]">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45] sm:text-xs">
-              <span className="h-px w-8 bg-[#755B45]" aria-hidden="true" />
+            <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
+              <span className="h-px w-8 bg-[#9B8265]" aria-hidden="true" />
               Find Your Treatment · Step-by-Step Guide
             </p>
             <h2 className="mt-3 font-serif text-3xl text-[#262D27] sm:text-4xl lg:text-5xl">
@@ -58,9 +58,9 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-12">
-          <div className="grid gap-6 rounded-2xl border border-[#9AA48A]/35 bg-[#FAF9F4] p-5 shadow-sm sm:p-7 lg:col-span-7">
+          <div className="grid gap-6 rounded-2xl border border-[#B3A999]/35 bg-[#FAF9F4] p-5 shadow-sm sm:p-7 lg:col-span-7">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#755B45]">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9B8265]">
                 Step 1 of 3 · Select stone type
               </p>
               <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-4" role="group" aria-label="Stone type">
@@ -75,8 +75,8 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
                       onClick={() => setStone(item)}
                       className={`flex min-h-12 items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-xs font-semibold transition-colors sm:text-sm ${
                         active
-                          ? "border-[#173D32] bg-[#173D32] text-[#FAF9F4]"
-                          : "border-[#E9E4D8] bg-white text-[#262D27] hover:border-[#173D32]/50"
+                          ? "border-[#242729] bg-[#242729] text-[#FAF9F4]"
+                          : "border-[#E9E4D8] bg-white text-[#262D27] hover:border-[#242729]/50"
                       }`}
                     >
                       <span>{item}</span>
@@ -88,7 +88,7 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
             </div>
 
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#755B45]">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9B8265]">
                 Step 2 of 3 · What is the floor like?
               </p>
               <div className="mt-3 grid gap-2.5 sm:grid-cols-3" role="group" aria-label="Floor condition">
@@ -103,8 +103,8 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
                       onClick={() => setCondition(item)}
                       className={`flex min-h-12 items-center justify-between gap-2 rounded-xl border px-4 py-3 text-left text-xs font-semibold transition-colors sm:text-sm ${
                         active
-                          ? "border-[#173D32] bg-[#173D32] text-[#FAF9F4]"
-                          : "border-[#E9E4D8] bg-white text-[#262D27] hover:border-[#173D32]/50"
+                          ? "border-[#242729] bg-[#242729] text-[#FAF9F4]"
+                          : "border-[#E9E4D8] bg-white text-[#262D27] hover:border-[#242729]/50"
                       }`}
                     >
                       <span>{item}</span>
@@ -119,7 +119,7 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
           <div
             data-testid="matcher-result"
             aria-live="polite"
-            className="flex flex-col justify-between rounded-2xl border border-[#173D32]/20 bg-[#173D32] p-6 text-[#FAF9F4] shadow-lg sm:p-7 lg:col-span-5"
+            className="flex flex-col justify-between rounded-2xl border border-[#242729]/20 bg-[#242729] p-6 text-[#FAF9F4] shadow-lg sm:p-7 lg:col-span-5"
           >
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#E9E4D8]">
@@ -135,7 +135,7 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
                 {result.summary}
               </p>
               <div className="mt-4 flex items-start gap-2 rounded-xl border border-[#FAF9F4]/15 bg-[#FAF9F4]/8 p-3 text-xs leading-relaxed text-[#E9E4D8]">
-                <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#9AA48A]" aria-hidden="true" />
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#B3A999]" aria-hidden="true" />
                 <span>
                   Guide only: this matcher cannot diagnose exact stone composition or guarantee results. A physical floor
                   inspection is performed before confirming treatment and estimate.
@@ -149,7 +149,7 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="matcher-whatsapp-btn"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#755B45] px-6 text-sm font-semibold text-[#FAF9F4] hover:bg-[#5E4836]"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#9B8265] px-6 text-sm font-semibold text-[#FAF9F4] hover:bg-[#80694F]"
               >
                 <WhatsAppIcon className="h-4 w-4" />
                 Enquire on WhatsApp
@@ -159,7 +159,7 @@ export default function StoneMatcher({ onPrefillEnquiry }) {
                   type="button"
                   onClick={handlePrefill}
                   data-testid="matcher-prefill-btn"
-                  className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-[#E9E4D8]/40 px-4 text-xs font-semibold text-[#FAF9F4] hover:bg-[#FAF9F4] hover:text-[#173D32]"
+                  className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-[#E9E4D8]/40 px-4 text-xs font-semibold text-[#FAF9F4] hover:bg-[#FAF9F4] hover:text-[#242729]"
                 >
                   Pre-fill Estimate Form
                 </button>

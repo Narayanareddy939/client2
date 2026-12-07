@@ -50,7 +50,7 @@ const Field = ({ id, label, error, required, children }) => (
   <div>
     <label htmlFor={id} className="text-xs font-bold uppercase tracking-[0.14em] text-[#262D27]/85">
       {label}
-      {required && <span className="text-[#755B45]"> *</span>}
+      {required && <span className="text-[#9B8265]"> *</span>}
     </label>
     {children}
     {error && (
@@ -62,11 +62,11 @@ const Field = ({ id, label, error, required, children }) => (
 );
 
 const inputCls =
-  "mt-2 block w-full rounded-xl border border-[#9AA48A]/55 bg-white px-4 py-3 text-sm text-[#262D27] outline-none transition-[border-color,box-shadow] placeholder:text-[#262D27]/45 focus:border-[#173D32] focus:ring-2 focus:ring-[#173D32]/25 sm:text-base";
+  "mt-2 block w-full rounded-xl border border-[#B3A999]/55 bg-white px-4 py-3 text-sm text-[#262D27] outline-none transition-[border-color,box-shadow] placeholder:text-[#262D27]/45 focus:border-[#242729] focus:ring-2 focus:ring-[#242729]/25 sm:text-base";
 
 const InfoRow = ({ icon, label, children }) => (
   <div className="flex gap-3.5 border-t border-[#FAF9F4]/15 py-4">
-    <span className="mt-0.5 text-[#9AA48A]" aria-hidden="true">
+    <span className="mt-0.5 text-[#B3A999]" aria-hidden="true">
       {icon}
     </span>
     <div>
@@ -134,9 +134,9 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
       className="bg-[#FAF9F4] px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
     >
       <div className="mx-auto grid max-w-[1440px] overflow-hidden rounded-3xl border border-[#E9E4D8] bg-white shadow-[0_18px_48px_-20px_rgba(23,61,50,0.18)] lg:grid-cols-12">
-        <div className="bg-[#173D32] p-6 text-[#FAF9F4] sm:p-9 lg:col-span-5 lg:p-10">
-          <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#9AA48A]">
-            <span className="h-px w-8 bg-[#9AA48A]" aria-hidden="true" />
+        <div className="bg-[#242729] p-6 text-[#FAF9F4] sm:p-9 lg:col-span-5 lg:p-10">
+          <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#B3A999]">
+            <span className="h-px w-8 bg-[#B3A999]" aria-hidden="true" />
             Contact &amp; Free Estimate
           </p>
           <h2 className="mt-4 font-serif text-3xl leading-tight sm:text-4xl lg:text-5xl">
@@ -145,7 +145,7 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#E9E4D8]">
             Share your floor details for marble, granite, Kota stone, or mosaic polishing in Hyderabad.
           </p>
-          <p className="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#9AA48A]">
+          <p className="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#B3A999]">
             {BUSINESS.name}
           </p>
 
@@ -212,14 +212,14 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
         >
           <div className="sm:col-span-2">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#755B45]">
+              <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#9B8265]">
                 WhatsApp Enquiry Composer · Step {completedSteps} of 3
               </span>
               <span className="text-xs text-[#262D27]/70">No account needed</span>
             </div>
             <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[#E9E4D8]" aria-hidden="true">
               <div
-                className="h-full rounded-full bg-[#173D32] transition-all duration-300"
+                className="h-full rounded-full bg-[#242729] transition-all duration-300"
                 style={{ width: `${(completedSteps / 3) * 100}%` }}
               />
             </div>
@@ -250,8 +250,8 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
                     }}
                     className={`min-h-10 rounded-full border px-3.5 text-xs font-semibold transition-colors ${
                       active
-                        ? "border-[#173D32] bg-[#173D32] text-[#FAF9F4]"
-                        : "border-[#E9E4D8] bg-[#FAF9F4] text-[#262D27] hover:border-[#173D32]"
+                        ? "border-[#242729] bg-[#242729] text-[#FAF9F4]"
+                        : "border-[#E9E4D8] bg-[#FAF9F4] text-[#262D27] hover:border-[#242729]"
                     }`}
                   >
                     {svcName}
@@ -377,7 +377,7 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
             <button
               type="submit"
               data-testid="contact-submit-btn"
-              className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-[#755B45] px-8 text-sm font-semibold text-[#FAF9F4] shadow-sm hover:bg-[#5E4836] sm:w-auto"
+              className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-[#9B8265] px-8 text-sm font-semibold text-[#FAF9F4] shadow-sm hover:bg-[#80694F] sm:w-auto"
             >
               <WhatsAppIcon className="h-5 w-5" />
               Send via WhatsApp
@@ -392,9 +392,9 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
               <div
                 role="status"
                 data-testid="contact-whatsapp-ready"
-                className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#173D32]/25 bg-[#E9E4D8]/50 p-4 text-xs text-[#262D27]"
+                className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#242729]/25 bg-[#E9E4D8]/50 p-4 text-xs text-[#262D27]"
               >
-                <span className="flex items-center gap-2 font-semibold text-[#173D32]">
+                <span className="flex items-center gap-2 font-semibold text-[#242729]">
                   <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
                   WhatsApp message ready — press Send inside WhatsApp to complete your enquiry.
                 </span>
@@ -403,7 +403,7 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
                   target="_blank"
                   rel="noopener noreferrer"
                   data-testid="contact-whatsapp-prepared-link"
-                  className="font-bold text-[#755B45] underline underline-offset-4"
+                  className="font-bold text-[#9B8265] underline underline-offset-4"
                 >
                   Open WhatsApp again →
                 </a>

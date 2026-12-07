@@ -24,9 +24,9 @@ export default function Footer() {
                 href={BUSINESS.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="WhatsApp Royal Stone Polishing Services"
+                aria-label="WhatsApp Marble Polishing Services"
                 data-testid="footer-whatsapp-link"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF9F4]/25 text-[#FAF9F4] hover:bg-[#755B45]"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF9F4]/25 text-[#FAF9F4] hover:bg-[#9B8265]"
               >
                 <WhatsAppIcon className="h-5 w-5" />
               </a>
@@ -36,7 +36,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 aria-label={`Instagram ${BUSINESS.instagramHandle}`}
                 data-testid="footer-instagram-link"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF9F4]/25 text-[#FAF9F4] hover:bg-[#755B45]"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF9F4]/25 text-[#FAF9F4] hover:bg-[#9B8265]"
               >
                 <InstagramIcon className="h-5 w-5" />
               </a>
@@ -44,7 +44,7 @@ export default function Footer() {
           </div>
 
           <nav aria-label="Footer navigation">
-            <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-[#9AA48A]">Quick Links</h2>
+            <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-[#B3A999]">Quick Links</h2>
             <ul className="mt-4 space-y-2.5 text-sm text-[#E9E4D8]/90">
               {FOOTER_NAV.map((item) => (
                 <li key={item.id}>
@@ -57,7 +57,7 @@ export default function Footer() {
           </nav>
 
           <nav aria-label="Featured services">
-            <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-[#9AA48A]">Services</h2>
+            <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-[#B3A999]">Services</h2>
             <ul className="mt-4 space-y-2.5 text-sm text-[#E9E4D8]/90">
               {MARBLE_SERVICES.slice(0, 6).map((service) => (
                 <li key={service.id}>
@@ -75,9 +75,9 @@ export default function Footer() {
           </nav>
 
           <address className="not-italic">
-            <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-[#9AA48A]">Visit &amp; Call</h2>
+            <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-[#B3A999]">Visit &amp; Call</h2>
             <div className="mt-4 flex gap-2.5 text-sm leading-relaxed text-[#E9E4D8]/90">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#9AA48A]" aria-hidden="true" />
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B3A999]" aria-hidden="true" />
               <span>
                 {BUSINESS.addressLines.map((line) => (
                   <span key={line} className="block">
@@ -102,7 +102,7 @@ export default function Footer() {
               data-testid="footer-phone-link"
               className="mt-4 flex items-center gap-2 text-sm text-[#E9E4D8]/90 hover:text-white"
             >
-              <Phone className="h-4 w-4 text-[#9AA48A]" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-[#B3A999]" aria-hidden="true" />
               {BUSINESS.phoneDisplay}
             </a>
             <a
@@ -110,7 +110,7 @@ export default function Footer() {
               data-testid="footer-email-link"
               className="mt-2.5 flex items-start gap-2 break-all text-sm text-[#E9E4D8]/90 hover:text-white"
             >
-              <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#9AA48A]" aria-hidden="true" />
+              <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#B3A999]" aria-hidden="true" />
               {BUSINESS.email}
             </a>
           </address>

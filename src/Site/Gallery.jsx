@@ -53,7 +53,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
         <div className="mb-7 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           {showHeading && (
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45] sm:text-xs">
+              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
                 Illustrative Stone Finishes
               </p>
               <h2 className="mt-2 font-serif text-3xl text-[#262D27] sm:text-4xl lg:text-5xl">
@@ -78,8 +78,8 @@ export default function Gallery({ preview = false, showHeading = true }) {
                   data-testid={`gallery-filter-${slug(item)}`}
                   className={`min-h-11 rounded-full border px-4 text-xs font-semibold transition-colors ${
                     active
-                      ? "border-[#173D32] bg-[#173D32] text-[#FAF9F4]"
-                      : "border-[#9AA48A]/60 bg-[#FAF9F4] text-[#262D27] hover:border-[#173D32]"
+                      ? "border-[#242729] bg-[#242729] text-[#FAF9F4]"
+                      : "border-[#B3A999]/60 bg-[#FAF9F4] text-[#262D27] hover:border-[#242729]"
                   }`}
                 >
                   {item}
@@ -98,7 +98,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
                   type="button"
                   onClick={() => moveStrip(-1)}
                   aria-label="Scroll gallery left"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-[#173D32]/25 bg-white text-[#173D32]"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-[#242729]/25 bg-white text-[#242729]"
                 >
                   <ArrowLeft className="h-4 w-4" />
                 </button>
@@ -106,7 +106,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
                   type="button"
                   onClick={() => moveStrip(1)}
                   aria-label="Scroll gallery right"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-[#173D32]/25 bg-white text-[#173D32]"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-[#242729]/25 bg-white text-[#242729]"
                 >
                   <ArrowRight className="h-4 w-4" />
                 </button>
@@ -137,14 +137,14 @@ export default function Gallery({ preview = false, showHeading = true }) {
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#173D32]/80 via-transparent to-transparent" />
+                  <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#242729]/80 via-transparent to-transparent" />
                   <span className="pointer-events-none absolute bottom-3.5 left-4 right-4 text-[#FAF9F4]">
                     <span className="block text-[10px] font-bold uppercase tracking-[0.15em] text-[#E9E4D8]">
                       {item.category}
                     </span>
                     <span className="mt-0.5 block font-serif text-lg">{item.title}</span>
                   </span>
-                  <span className="pointer-events-none absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#173D32]/75 text-[#FAF9F4] opacity-90 transition-opacity group-hover:opacity-100">
+                  <span className="pointer-events-none absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#242729]/75 text-[#FAF9F4] opacity-90 transition-opacity group-hover:opacity-100">
                     <Expand className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </button>
@@ -155,7 +155,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
                 type="button"
                 onClick={() => setMobileExpanded((value) => !value)}
                 aria-expanded={mobileExpanded}
-                className="mobile-expand-toggle mx-auto mt-4 flex min-h-11 items-center gap-2 rounded-full border border-[#173D32]/25 bg-white px-5 text-xs font-bold text-[#173D32] shadow-sm"
+                className="mobile-expand-toggle mx-auto mt-4 flex min-h-11 items-center gap-2 rounded-full border border-[#242729]/25 bg-white px-5 text-xs font-bold text-[#242729] shadow-sm"
               >
                 {mobileExpanded ? "Show less" : `Show ${filtered.length - 3} more`}
                 {mobileExpanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
@@ -184,14 +184,14 @@ export default function Gallery({ preview = false, showHeading = true }) {
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#173D32]/80 via-transparent to-transparent" />
+                  <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#242729]/80 via-transparent to-transparent" />
                   <span className="pointer-events-none absolute bottom-3.5 left-4 right-4 text-[#FAF9F4]">
                     <span className="block text-[10px] font-bold uppercase tracking-[0.15em] text-[#E9E4D8]">
                       {item.category}
                     </span>
                     <span className="mt-0.5 block font-serif text-lg">{item.title}</span>
                   </span>
-                  <span className="pointer-events-none absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#173D32]/75 text-[#FAF9F4]">
+                  <span className="pointer-events-none absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#242729]/75 text-[#FAF9F4]">
                     <Expand className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </button>
@@ -200,7 +200,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
           </div>
         )}
 
-        <div className="mt-7 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#9AA48A]/45 bg-[#173D32] p-5 text-[#FAF9F4] sm:flex-row sm:items-center">
+        <div className="mt-7 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#B3A999]/45 bg-[#242729] p-5 text-[#FAF9F4] sm:flex-row sm:items-center">
           <div>
             <p className="font-serif text-xl">Have a floor like this?</p>
             <p className="mt-1 text-xs text-[#E9E4D8] sm:text-sm">
@@ -212,7 +212,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
               href={whatsappUrl(GENERAL_MESSAGE)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#755B45] px-5 text-xs font-semibold text-[#FAF9F4] hover:bg-[#5E4836]"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#9B8265] px-5 text-xs font-semibold text-[#FAF9F4] hover:bg-[#80694F]"
             >
               <WhatsAppIcon className="h-4 w-4" />
               Send Floor Photo on WhatsApp
@@ -220,7 +220,7 @@ export default function Gallery({ preview = false, showHeading = true }) {
             {preview && (
               <Link
                 to="/gallery"
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-[#E9E4D8]/40 px-5 text-xs font-semibold text-[#FAF9F4] hover:bg-[#FAF9F4] hover:text-[#173D32]"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-[#E9E4D8]/40 px-5 text-xs font-semibold text-[#FAF9F4] hover:bg-[#FAF9F4] hover:text-[#242729]"
               >
                 View Full Gallery <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>

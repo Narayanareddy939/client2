@@ -3,44 +3,47 @@
 @tailwind utilities;
 
 html {
-    position: relative;
-    -webkit-text-size-adjust: 100%;
+  position: relative;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
-    font-family: "Inter", system-ui, sans-serif;
-    background: #F5F2EC;
-    color: #252925;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  background: #FAF9F4;
+  color: #262D27;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 @layer base {
-    :root {
-        --background: 40 27% 94%;
-        --foreground: 120 5% 15%;
-        --card: 0 0% 100%;
-        --card-foreground: 120 5% 15%;
-        --popover: 0 0% 100%;
-        --popover-foreground: 120 5% 15%;
-        --primary: 13 42% 46%;
-        --primary-foreground: 0 0% 100%;
-        --secondary: 37 15% 82%;
-        --secondary-foreground: 120 5% 15%;
-        --muted: 142 10% 36%;
-        --muted-foreground: 100 4% 27%;
-        --accent: 13 42% 46%;
-        --accent-foreground: 0 0% 100%;
-        --destructive: 8 59% 40%;
-        --destructive-foreground: 0 0% 98%;
-        --border: 37 15% 82%;
-        --input: 37 15% 82%;
-        --ring: 13 42% 46%;
-        --radius: 1rem;
-    }
+  :root {
+    --background: 48 33% 97%;
+    --foreground: 220 4% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 4% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 4% 15%;
+    --primary: 220 6% 15%;
+    --primary-foreground: 48 33% 97%;
+    --secondary: 43 27% 88%;
+    --secondary-foreground: 220 4% 15%;
+    --muted: 85 13% 59%;
+    --muted-foreground: 220 4% 24%;
+    --accent: 28 26% 36%;
+    --accent-foreground: 48 33% 97%;
+    --destructive: 8 59% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 43 20% 82%;
+    --input: 43 20% 82%;
+    --ring: 220 6% 15%;
+    --radius: 1rem;
+  }
 }
 
 @layer base {
-    * { @apply border-border; }
+  * {
+    @apply border-border;
+  }
 }

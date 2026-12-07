@@ -19,7 +19,7 @@ export default function ProcessSection() {
     >
       <div className="mx-auto max-w-[1440px]">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45] sm:text-xs">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
             How We Work
           </p>
           <h2 className="mt-2 font-serif text-3xl text-[#262D27] sm:text-4xl lg:text-5xl">
@@ -38,7 +38,7 @@ export default function ProcessSection() {
           <motion.div
             aria-hidden="true"
             style={{ scaleY: shouldReduceMotion ? 1 : scaleY, originY: 0 }}
-            className="absolute bottom-6 left-5 top-6 w-0.5 bg-[#755B45] sm:left-6"
+            className="absolute bottom-6 left-5 top-6 w-0.5 bg-[#9B8265] sm:left-6"
           />
 
           <ol className="space-y-4">
@@ -52,7 +52,7 @@ export default function ProcessSection() {
                 transition={{ duration: 0.5, delay: (item.step - 1) * 0.035 }}
                 className="process-step relative flex items-start gap-4 pl-14 sm:gap-5 sm:pl-16"
               >
-                <span className="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#755B45] bg-[#173D32] text-sm font-bold text-[#FAF9F4] sm:h-12 sm:w-12">
+                <span className="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#9B8265] bg-[#242729] text-sm font-bold text-[#FAF9F4] sm:h-12 sm:w-12">
                   {item.step}
                 </span>
                 <div className="w-full rounded-2xl border border-[#E9E4D8] bg-white p-4 shadow-sm sm:p-5">

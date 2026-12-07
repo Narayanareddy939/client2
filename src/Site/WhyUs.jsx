@@ -23,13 +23,13 @@ export default function WhyUs() {
             decoding="async"
             className="about-photo h-full w-full object-cover"
           />
-          <span className="absolute bottom-4 left-4 rounded-full bg-[#173D32]/90 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#FAF9F4]">
+          <span className="absolute bottom-4 left-4 rounded-full bg-[#242729]/90 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#FAF9F4]">
             Illustrative stone interior
           </span>
         </div>
 
         <div className="flex flex-col justify-center bg-[#FAF9F4] px-5 py-12 sm:px-8 sm:py-14 lg:px-10 xl:px-12">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45] sm:text-xs">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
             About Us
           </p>
           <h2 className="mt-3 font-serif text-3xl leading-[1.1] text-[#262D27] sm:text-4xl lg:text-5xl">
@@ -48,15 +48,15 @@ export default function WhyUs() {
             className="proof-grid mt-6 grid grid-cols-3 gap-2.5"
           >
             <div className="rounded-xl border border-[#E9E4D8] bg-white p-3 text-center">
-              <p className="text-xs font-bold text-[#173D32]">Shaikpet</p>
+              <p className="text-xs font-bold text-[#242729]">Shaikpet</p>
               <p className="mt-0.5 text-[11px] text-[#262D27]/75">Hyderabad</p>
             </div>
             <div className="rounded-xl border border-[#E9E4D8] bg-white p-3 text-center">
-              <p className="text-xs font-bold text-[#173D32]">{MARBLE_SERVICES.length} Services</p>
+              <p className="text-xs font-bold text-[#242729]">{MARBLE_SERVICES.length} Services</p>
               <p className="mt-0.5 text-[11px] text-[#262D27]/75">Stone &amp; Floor Care</p>
             </div>
             <div className="rounded-xl border border-[#E9E4D8] bg-white p-3 text-center">
-              <a href={BUSINESS.phoneHref} className="text-xs font-bold text-[#173D32] hover:underline">
+              <a href={BUSINESS.phoneHref} className="text-xs font-bold text-[#242729] hover:underline">
                 {BUSINESS.phoneDisplay}
               </a>
               <p className="mt-0.5 text-[11px] text-[#262D27]/75">Direct Phone</p>
@@ -75,8 +75,8 @@ export default function WhyUs() {
                   transition={{ duration: 0.45, delay: idx * 0.08 }}
                   className="benefit-card rounded-xl border border-[#E9E4D8] bg-white p-4"
                 >
-                  <div className="flex items-center gap-2 text-sm font-semibold text-[#173D32]">
-                    <Icon className="h-4 w-4 shrink-0 text-[#755B45]" aria-hidden="true" />
+                  <div className="flex items-center gap-2 text-sm font-semibold text-[#242729]">
+                    <Icon className="h-4 w-4 shrink-0 text-[#9B8265]" aria-hidden="true" />
                     <span>{title}</span>
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-[#262D27]/80">{text}</p>
@@ -87,7 +87,7 @@ export default function WhyUs() {
 
           <Link
             to="/about"
-            className="mt-7 inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#173D32] px-6 text-sm font-semibold text-[#FAF9F4] hover:bg-[#102B23]"
+            className="mt-7 inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#242729] px-6 text-sm font-semibold text-[#FAF9F4] hover:bg-[#181A1C]"
           >
             More About Us <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>

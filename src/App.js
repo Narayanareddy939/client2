@@ -90,7 +90,7 @@ function SiteLayout() {
     <div id="top" className="min-h-screen overflow-x-clip bg-[#FAF9F4] text-[#262D27]">
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-[#173D32] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#FAF9F4]"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-[#242729] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#FAF9F4]"
       >
         Skip to content
       </a>

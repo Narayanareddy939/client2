@@ -13,8 +13,8 @@ export default function LocationSection() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-stretch">
           <div className="flex flex-col justify-between rounded-2xl border border-[#E9E4D8] bg-white p-6 shadow-sm sm:p-8 lg:col-span-5">
             <div>
-              <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45] sm:text-xs">
-                <span className="h-px w-8 bg-[#755B45]" aria-hidden="true" />
+              <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
+                <span className="h-px w-8 bg-[#9B8265]" aria-hidden="true" />
                 Visit &amp; Service Location
               </p>
               <h2 className="mt-3 font-serif text-3xl text-[#262D27] sm:text-4xl">
@@ -22,9 +22,9 @@ export default function LocationSection() {
               </h2>
 
               <div className="mt-5 flex items-start gap-3 rounded-xl border border-[#E9E4D8] bg-[#FAF9F4] p-4">
-                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#755B45]" aria-hidden="true" />
+                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#9B8265]" aria-hidden="true" />
                 <address className="not-italic text-sm leading-relaxed text-[#262D27]" data-testid="location-address">
-                  <strong className="block font-semibold text-[#173D32]">{BUSINESS.name}</strong>
+                  <strong className="block font-semibold text-[#242729]">{BUSINESS.name}</strong>
                   {BUSINESS.addressLines.map((line) => (
                     <span key={line} className="block">
                       {line}
@@ -44,7 +44,7 @@ export default function LocationSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="location-directions-link"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#173D32] bg-white px-6 text-sm font-semibold text-[#173D32] hover:bg-[#173D32] hover:text-[#FAF9F4]"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#242729] bg-white px-6 text-sm font-semibold text-[#242729] hover:bg-[#242729] hover:text-[#FAF9F4]"
               >
                 <Navigation className="h-4 w-4" aria-hidden="true" />
                 Get Directions
@@ -54,7 +54,7 @@ export default function LocationSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="location-instagram-link"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#9AA48A] bg-[#FAF9F4] px-6 text-sm font-semibold text-[#262D27] hover:border-[#755B45] hover:text-[#755B45]"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#B3A999] bg-[#FAF9F4] px-6 text-sm font-semibold text-[#262D27] hover:border-[#9B8265] hover:text-[#9B8265]"
               >
                 <InstagramIcon className="h-4 w-4" />
                 Instagram {BUSINESS.instagramHandle}
@@ -78,7 +78,7 @@ export default function LocationSection() {
                 href={MAPS_DIRECTIONS}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-semibold text-[#173D32] underline underline-offset-4"
+                className="font-semibold text-[#242729] underline underline-offset-4"
               >
                 Open route in Google Maps
               </a>

@@ -1,33 +1,6 @@
 import { useRef, useState } from "react";
 import { MoveHorizontal } from "lucide-react";
-import { Reveal, Eyebrow } from "./Reveal";
-
-const COMPARISONS = [
-  {
-    id: "marble-floor",
-    before: "/images/before.webp",
-    after: "/images/after.webp",
-    title: "Marble floor polishing",
-    beforeAlt: "Marble floor before polishing",
-    afterAlt: "Marble floor after polishing",
-  },
-  {
-    id: "grey-marble",
-    before: "/images/white-curtain.webp",
-    after: "/images/beige-doorway.webp",
-    title: "Grey marble restoration",
-    beforeAlt: "Marble floor before restoration in a bright room",
-    afterAlt: "Restored marble floor in a bright room",
-  },
-  {
-    id: "stone-floor",
-    before: "/images/hero-corridor.webp",
-    after: "/images/lobby.webp",
-    title: "Stone floor polishing",
-    beforeAlt: "Stone corridor before polishing",
-    afterAlt: "Polished stone lobby floor",
-  },
-];
+import { BEFORE_AFTER_COMPARISONS } from "../data/site";
 
 const getSrcSet = (src) => {
   if (!src.endsWith(".webp") || src === "/images/before.webp" || src === "/images/after.webp") return undefined;
@@ -42,13 +15,14 @@ function BeforeAfterCard({ comparison }) {
   const updatePosition = (clientX) => {
     if (!sliderRef.current) return;
     const { left, width } = sliderRef.current.getBoundingClientRect();
+    if (!width) return;
     setPosition(Math.min(100, Math.max(0, ((clientX - left) / width) * 100)));
   };
 
   const onPointerDown = (event) => {
     if (event.pointerType === "mouse" && event.button !== 0) return;
     setDragging(true);
-    event.currentTarget.setPointerCapture(event.pointerId);
+    event.currentTarget.setPointerCapture?.(event.pointerId);
     updatePosition(event.clientX);
   };
 
@@ -60,15 +34,23 @@ function BeforeAfterCard({ comparison }) {
     if (event.key === "ArrowLeft") {
       event.preventDefault();
       setPosition((value) => Math.max(0, value - 5));
-    }
-    if (event.key === "ArrowRight") {
+    } else if (event.key === "ArrowRight") {
       event.preventDefault();
       setPosition((value) => Math.min(100, value + 5));
+    } else if (event.key === "Home") {
+      event.preventDefault();
+      setPosition(0);
+    } else if (event.key === "End") {
+      event.preventDefault();
+      setPosition(100);
     }
   };
 
   return (
-    <figure data-testid={`before-after-card-${comparison.id}`} className="overflow-hidden rounded-2xl border border-white/10 bg-[#252925] shadow-[0_20px_50px_-35px_rgba(0,0,0,0.8)]">
+    <figure
+      data-testid={`before-after-card-${comparison.id}`}
+      className="overflow-hidden rounded-2xl border border-[#FAF9F4]/15 bg-[#123027] shadow-[0_20px_50px_-32px_rgba(0,0,0,0.65)]"
+    >
       <div
         ref={sliderRef}
         data-testid={`before-after-slider-${comparison.id}`}
@@ -79,13 +61,44 @@ function BeforeAfterCard({ comparison }) {
         className="relative aspect-[4/3] cursor-ew-resize select-none overflow-hidden"
         style={{ touchAction: "pan-y" }}
       >
-        <img src={comparison.after} srcSet={getSrcSet(comparison.after)} sizes="(max-width: 1023px) 50vw, 33vw" alt={comparison.afterAlt} className="absolute inset-0 h-full w-full object-cover" draggable="false" loading="lazy" decoding="async" />
+        <img
+          src={comparison.after}
+          srcSet={getSrcSet(comparison.after)}
+          sizes="(max-width: 1023px) 100vw, 33vw"
+          width={800}
+          height={600}
+          alt={comparison.afterAlt}
+          className="absolute inset-0 h-full w-full object-cover"
+          draggable="false"
+          loading="lazy"
+          decoding="async"
+        />
         <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}>
-          <img src={comparison.before} srcSet={getSrcSet(comparison.before)} sizes="(max-width: 1023px) 50vw, 33vw" alt={comparison.beforeAlt} className="comparison-before absolute inset-0 h-full w-full object-cover" draggable="false" loading="lazy" decoding="async" />
+          <img
+            src={comparison.before}
+            srcSet={getSrcSet(comparison.before)}
+            sizes="(max-width: 1023px) 100vw, 33vw"
+            width={800}
+            height={600}
+            alt={comparison.beforeAlt}
+            className="absolute inset-0 h-full w-full object-cover brightness-[0.82] contrast-[0.9] saturate-[0.75]"
+            draggable="false"
+            loading="lazy"
+            decoding="async"
+          />
         </div>
-        <span className="absolute left-2 top-2 rounded-sm bg-[#252925]/90 px-2 py-1 text-[8px] font-semibold uppercase tracking-[0.16em] text-white sm:left-3 sm:top-3 sm:text-[9px]">Before</span>
-        <span className="absolute right-2 top-2 rounded-sm bg-[#C8856D] px-2 py-1 text-[8px] font-semibold uppercase tracking-[0.16em] text-[#252925] sm:right-3 sm:top-3 sm:text-[9px]">After</span>
-        <div className="absolute inset-y-0 w-0.5 bg-[#C8856D] shadow-[0_0_12px_rgba(0,0,0,0.5)]" style={{ left: `${position}%` }}>
+
+        <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-[#242729]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[#FAF9F4]">
+          Before
+        </span>
+        <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-[#9B8265] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[#FAF9F4]">
+          After
+        </span>
+
+        <div
+          className="absolute inset-y-0 w-0.5 bg-[#FAF9F4] shadow-[0_0_12px_rgba(0,0,0,0.5)]"
+          style={{ left: `${position}%` }}
+        >
           <button
             type="button"
             role="slider"
@@ -96,13 +109,13 @@ function BeforeAfterCard({ comparison }) {
             aria-valuetext={`${Math.round(position)}% before image visible`}
             onKeyDown={onKeyDown}
             data-testid={`before-after-handle-${comparison.id}`}
-            className="absolute left-1/2 top-1/2 flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/50 bg-[#C8856D] text-[#252925] shadow-lg transition-transform duration-300 hover:scale-110 sm:h-11 sm:w-11"
+            className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#FAF9F4] bg-[#9B8265] text-[#FAF9F4] shadow-lg transition-transform hover:scale-105"
           >
-            <MoveHorizontal className="h-4 w-4 sm:h-5 sm:w-5" />
+            <MoveHorizontal className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
       </div>
-      <figcaption className="px-3 py-2.5 text-center text-[10px] font-medium uppercase tracking-[0.14em] text-zinc-300 sm:px-4 sm:py-3 sm:text-xs">
+      <figcaption className="px-4 py-3 text-center text-xs font-medium tracking-wide text-[#E9E4D8]">
         {comparison.title}
       </figcaption>
     </figure>
@@ -110,27 +123,53 @@ function BeforeAfterCard({ comparison }) {
 }
 
 export default function BeforeAfter() {
+  const [mobileIndex, setMobileIndex] = useState(0);
+
   return (
-    <section data-testid="before-after-section" className="bg-[#252925] px-4 py-16 text-[#F5F2EC] sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-[1680px]">
-        <div className="mb-8 grid gap-4 sm:mb-10 lg:grid-cols-12 lg:items-end">
-          <Reveal className="lg:col-span-7">
-            <Eyebrow dark>The transformation</Eyebrow>
-            <h2 className="f-serif mt-4 text-3xl leading-[1.05] sm:text-4xl lg:text-5xl">
-              From dull and worn to <em className="text-[#C8856D]">mirror-bright.</em>
-            </h2>
-          </Reveal>
-          <Reveal delay={0.1} className="lg:col-span-5">
-            <p className="max-w-xl text-xs leading-relaxed text-zinc-300 sm:text-sm">
-              Drag each divider to compare the floor finish before and after polishing.
+    <section
+      id="before-after"
+      data-testid="before-after-section"
+      className="bg-[#242729] px-4 py-14 text-[#FAF9F4] sm:px-6 sm:py-16 lg:px-8 lg:py-20"
+    >
+      <div className="mx-auto max-w-[1440px]">
+        <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <p className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#B3A999] sm:text-xs">
+              <span className="h-px w-8 bg-[#B3A999]" aria-hidden="true" />
+              Finish Comparison
             </p>
-          </Reveal>
+            <h2 className="mt-3 font-serif text-3xl text-[#FAF9F4] sm:text-4xl lg:text-5xl">
+              Before &amp; After Polish Comparison
+            </h2>
+          </div>
+          <div className="max-w-md text-xs leading-relaxed text-[#E9E4D8]/90 sm:text-sm">
+            <p>Drag the divider or use Left/Right arrow keys to compare surface sheen.</p>
+            <p className="mt-1 font-semibold text-[#E9E4D8]">
+              Illustrative comparison — not a verified client result.
+            </p>
+          </div>
         </div>
-        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 lg:gap-6">
-          {COMPARISONS.map((comparison, index) => (
-            <Reveal key={comparison.id} y={24} className={index === 2 ? "hidden lg:block" : ""}>
+
+        <div className="grid gap-6 lg:grid-cols-3">
+          {BEFORE_AFTER_COMPARISONS.map((comparison, idx) => (
+            <div key={comparison.id} className={idx === mobileIndex ? "block" : "hidden lg:block"}>
               <BeforeAfterCard comparison={comparison} />
-            </Reveal>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-4 flex items-center justify-center gap-2.5 lg:hidden" aria-label="Choose comparison example">
+          {BEFORE_AFTER_COMPARISONS.map((item, idx) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => setMobileIndex(idx)}
+              aria-label={`View comparison ${idx + 1}: ${item.title}`}
+              aria-current={mobileIndex === idx ? "true" : "false"}
+              className={`h-3 rounded-full transition-all ${
+                mobileIndex === idx ? "w-7 bg-[#E9E4D8]" : "w-3 bg-[#E9E4D8]/35"
+              }`}
+            />
           ))}
         </div>
       </div>

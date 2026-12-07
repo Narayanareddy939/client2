@@ -5,7 +5,7 @@ export const WhatsAppIcon = ({ className = "h-5 w-5" }) => (
 );
 
 export const InstagramIcon = ({ className = "h-5 w-5" }) => (
-  <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+  <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
     <rect x="3" y="3" width="18" height="18" rx="5" />
     <circle cx="12" cy="12" r="4.2" />
     <circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none" />
@@ -19,7 +19,7 @@ export const SocialLink = ({ href, label, children, className = "", testid }) =>
     rel="noopener noreferrer"
     aria-label={label}
     data-testid={testid}
-    className={`inline-flex h-11 w-11 items-center justify-center rounded-full border border-current/20 transition-[background-color,color,transform] duration-300 hover:-translate-y-0.5 hover:bg-[#A85D45] hover:text-[#252925] ${className}`}
+    className={`inline-flex h-11 w-11 items-center justify-center rounded-full border border-current/25 transition-[background-color,color,transform] duration-300 hover:-translate-y-0.5 hover:bg-[#9B8265] hover:text-[#FAF9F4] ${className}`}
   >
     {children}
   </a>

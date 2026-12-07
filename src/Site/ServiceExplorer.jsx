@@ -63,7 +63,7 @@ export default function ServiceExplorer({
       <div className="mx-auto max-w-[1440px]">
         {showHeading && (
           <div className="mx-auto mb-8 max-w-2xl text-center">
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#755B45] sm:text-xs">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
               Complete 18-Service Catalogue
             </p>
             <h2 className="mt-2 font-serif text-3xl text-[#262D27] sm:text-4xl lg:text-5xl">
@@ -93,8 +93,8 @@ export default function ServiceExplorer({
                   onClick={() => setCategory(cat)}
                   className={`inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border px-4 text-xs font-semibold transition-colors sm:text-sm ${
                     active
-                      ? "border-[#173D32] bg-[#173D32] text-[#FAF9F4]"
-                      : "border-[#9AA48A]/50 bg-white text-[#262D27] hover:border-[#173D32]"
+                      ? "border-[#242729] bg-[#242729] text-[#FAF9F4]"
+                      : "border-[#B3A999]/50 bg-white text-[#262D27] hover:border-[#242729]"
                   }`}
                 >
                   <span>{cat}</span>
@@ -115,7 +115,7 @@ export default function ServiceExplorer({
               placeholder="Search services..."
               aria-label="Search stone polishing services"
               data-testid="service-search-input"
-              className="min-h-11 w-full rounded-full border border-[#9AA48A]/50 bg-white pl-10 pr-10 text-sm text-[#262D27] placeholder:text-[#262D27]/55 focus:border-[#173D32] focus:outline-none focus:ring-2 focus:ring-[#173D32]/20"
+              className="min-h-11 w-full rounded-full border border-[#B3A999]/50 bg-white pl-10 pr-10 text-sm text-[#262D27] placeholder:text-[#262D27]/55 focus:border-[#242729] focus:outline-none focus:ring-2 focus:ring-[#242729]/20"
             />
             {query && (
               <button
@@ -145,7 +145,7 @@ export default function ServiceExplorer({
                 type="button"
                 onClick={() => setMobileExpanded((value) => !value)}
                 aria-expanded={mobileExpanded}
-                className="mobile-expand-toggle mx-auto mt-5 flex min-h-11 items-center gap-2 rounded-full border border-[#173D32]/25 bg-white px-5 text-xs font-bold text-[#173D32] shadow-sm"
+                className="mobile-expand-toggle mx-auto mt-5 flex min-h-11 items-center gap-2 rounded-full border border-[#242729]/25 bg-white px-5 text-xs font-bold text-[#242729] shadow-sm"
               >
                 {mobileExpanded ? "Show less" : `Show ${filtered.length - 4} more`}
                 {mobileExpanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
@@ -162,7 +162,7 @@ export default function ServiceExplorer({
                 setCategory("All");
                 setQuery("");
               }}
-              className="mt-4 inline-flex min-h-11 items-center rounded-full bg-[#173D32] px-5 text-xs font-semibold text-[#FAF9F4]"
+              className="mt-4 inline-flex min-h-11 items-center rounded-full bg-[#242729] px-5 text-xs font-semibold text-[#FAF9F4]"
             >
               Show All Services
             </button>

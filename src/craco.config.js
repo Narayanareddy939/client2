@@ -110,6 +110,11 @@ let webpackConfig = {
     },
     configure: (webpackConfig) => {
 
+      // Disable production source maps to prevent source exposure
+      if (!isDevServer && process.env.GENERATE_SOURCEMAP !== "true") {
+        webpackConfig.devtool = false;
+      }
+
       // Add ignored patterns to reduce watched directories
         webpackConfig.watchOptions = {
           ...webpackConfig.watchOptions,
