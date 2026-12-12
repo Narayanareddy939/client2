@@ -20,8 +20,8 @@ export const BUSINESS = {
   fullAddress: "H.No. 8-3-229/D/39/1, Venkatgiri, Yousufguda, Hyderabad, Telangana 500045",
   serviceArea: "Hyderabad, Telangana, India",
 
-  instagram: "https://www.instagram.com/srinath.nenavath/",
-  instagramHandle: "@srinath.nenavath",
+  instagram: "https://www.instagram.com/royalstonepolishingservices?gwpx=NmpwNHp2bTgyZm02",
+  instagramHandle: "@royalstonepolishingservices",
 };
 
 const ADDRESS_QUERY = `Royal Stone Polishing Services, ${BUSINESS.fullAddress}`;
