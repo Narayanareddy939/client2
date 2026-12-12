@@ -13,18 +13,18 @@ export const BUSINESS = {
   whatsappUrl: "https://wa.me/917730851757",
   email: "royalstonepolishingservies@gmail.com",
   addressLines: [
-    "H.NO. 8-1-68/A/238,",
-    "Vinayak Nagar Colony, Shaikpet,",
-    "Shivaji Nagar, Hyderabad, Telangana 500104",
+    "H.No. 8-3-229/D/39/1,",
+    "Venkatgiri, Yousufguda,",
+    "Hyderabad, Telangana 500045",
   ],
-  fullAddress: "H.NO. 8-1-68/A/238, Vinayak Nagar Colony, Shaikpet, Shivaji Nagar, Hyderabad, Telangana 500104",
+  fullAddress: "H.No. 8-3-229/D/39/1, Venkatgiri, Yousufguda, Hyderabad, Telangana 500045",
   serviceArea: "Hyderabad, Telangana, India",
 
   instagram: "https://www.instagram.com/srinath.nenavath/",
   instagramHandle: "@srinath.nenavath",
 };
 
-const ADDRESS_QUERY = `${BUSINESS.name}, ${BUSINESS.fullAddress}`;
+const ADDRESS_QUERY = `Royal Stone Polishing Services, ${BUSINESS.fullAddress}`;
 
 export const MAPS_DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(ADDRESS_QUERY)}`;
 export const MAPS_EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(ADDRESS_QUERY)}&output=embed`;
@@ -505,4 +505,4 @@ export const BEFORE_AFTER_COMPARISONS = [
 ];
 
 export const SERVICE_AREAS_NOTE =
-  "Serving residential and commercial stone floors across Hyderabad, Telangana, including Shaikpet, Jubilee Hills, Banjara Hills, Madhapur, Gachibowli, Kondapur, Kukatpally, Begumpet, and Secunderabad.";
+  "Serving residential and commercial stone floors across Hyderabad, Telangana, including Yousufguda, Venkatgiri, Jubilee Hills, Banjara Hills, Madhapur, Gachibowli, Kondapur, Kukatpally, Begumpet, and Secunderabad.";

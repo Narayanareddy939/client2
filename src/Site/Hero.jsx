@@ -121,7 +121,7 @@ export default function Hero({ onQuickCategory }) {
           <span data-testid="hero-finish-desc" className="sr-only">{activeFinish.description}</span>
           <p className="hidden items-center gap-2 text-xs font-medium text-[#FAF9F4]/80 sm:flex">
             <MapPin className="h-4 w-4 shrink-0 text-[#D4C2A8]" aria-hidden="true" />
-            Shaikpet · Serving Hyderabad
+            Yousufguda · Serving Hyderabad
           </p>
           <div role="tablist" aria-label="Marble finish preview options" className="grid w-full grid-cols-3 gap-2 sm:w-[390px]">
             {FINISH_OPTIONS.map((option) => {

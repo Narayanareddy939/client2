@@ -45,7 +45,7 @@ export function AboutPage() {
               Marble and stone polishing in Hyderabad.
             </h2>
             <p className="mt-4 text-sm leading-7 text-[#262D27]/85 sm:text-base">
-              {BUSINESS.name} is based in Shaikpet, Hyderabad, Telangana. We provide marble, granite,
+              {BUSINESS.name} is based in Yousufguda, Hyderabad, Telangana. We provide marble, granite,
               Kota stone, and mosaic floor polishing, grinding, honing, restoration, and deep floor cleaning.
             </p>
             <p className="mt-3 text-sm leading-7 text-[#262D27]/85 sm:text-base">

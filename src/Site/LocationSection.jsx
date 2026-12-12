@@ -65,7 +65,7 @@ export default function LocationSection() {
           <div className="flex flex-col overflow-hidden rounded-2xl border border-[#E9E4D8] bg-white shadow-sm lg:col-span-7">
             <div className="relative min-h-[320px] flex-1 bg-[#E9E4D8]/60 sm:min-h-[380px]">
               <iframe
-                title={`${BUSINESS.name} location map — Shaikpet, Hyderabad`}
+                title={`${BUSINESS.name} location map — Yousufguda, Hyderabad`}
                 src={MAPS_EMBED_URL}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

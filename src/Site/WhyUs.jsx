@@ -36,7 +36,7 @@ export default function WhyUs() {
             {BUSINESS.name}
           </h2>
           <p className="mt-4 text-sm leading-7 text-[#262D27]/85 sm:text-base">
-            Based in Shaikpet, Hyderabad, we polish, grind, clean, and restore marble, granite, Kota stone,
+            Based in Yousufguda, Hyderabad, we polish, grind, clean, and restore marble, granite, Kota stone,
             and mosaic floors across residential and commercial spaces.
           </p>
 
@@ -48,7 +48,7 @@ export default function WhyUs() {
             className="proof-grid mt-6 grid grid-cols-3 gap-2.5"
           >
             <div className="rounded-xl border border-[#E9E4D8] bg-white p-3 text-center">
-              <p className="text-xs font-bold text-[#242729]">Shaikpet</p>
+              <p className="text-xs font-bold text-[#242729]">Yousufguda</p>
               <p className="mt-0.5 text-[11px] text-[#262D27]/75">Hyderabad</p>
             </div>
             <div className="rounded-xl border border-[#E9E4D8] bg-white p-3 text-center">

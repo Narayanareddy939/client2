@@ -45,7 +45,7 @@ function SiteLayout() {
       },
       "/about": {
         title: `About Us | ${BUSINESS.name}`,
-        desc: `Learn about ${BUSINESS.name} in Shaikpet, Hyderabad — stone-appropriate polishing, grinding, and restoration.`,
+        desc: `Learn about ${BUSINESS.name} in Yousufguda, Hyderabad — stone-appropriate polishing, grinding, and restoration.`,
       },
       "/gallery": {
         title: `Our Work & Stone Finishes | ${BUSINESS.name}`,
