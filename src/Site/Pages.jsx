@@ -1,12 +1,14 @@
 import { ArrowRight, Clock3, Gem, Layers3, MessageSquare } from "lucide-react";
 import { Link, useSearchParams } from "react-router-dom";
-import { BENEFITS, BUSINESS, MARBLE_SERVICES } from "../data/site";
+import { BENEFITS, BUSINESS, MARBLE_SERVICES, PROJECT_PHOTOS } from "../data/site";
+import { serviceMessage, whatsappUrl } from "../lib/whatsapp";
 import Contact from "./Contact";
 import Gallery from "./Gallery";
 import LocationSection from "./LocationSection";
 import PageIntro from "./PageIntro";
 import ProcessSection from "./ProcessSection";
 import ServiceExplorer from "./ServiceExplorer";
+import { WhatsAppIcon } from "./Socialicons";
 
 const FEATURE_ICONS = [Layers3, Gem, Clock3, MessageSquare];
 
@@ -15,6 +17,72 @@ export function ServicesPage() {
     <>
       <PageIntro title="Our Services" image="tex-carrara" crumb="Services" />
       <ServiceExplorer showHeading />
+      <section
+        id="projects"
+        data-testid="services-projects-section"
+        className="border-t border-[#E9E4D8] bg-[#E9E4D8]/65 px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
+      >
+        <div className="mx-auto max-w-[1440px]">
+          <div className="mx-auto mb-10 max-w-2xl text-center">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
+              Completed Site Work
+            </p>
+            <h2 className="mt-2 font-serif text-3xl text-[#262D27] sm:text-4xl lg:text-5xl">
+              Our Marble Polishing Projects
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#262D27]/80 sm:text-base">
+              Actual marble floor polishing and restoration results completed by {BUSINESS.name} across Hyderabad homes.
+            </p>
+          </div>
+
+          <div className="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {PROJECT_PHOTOS.map((project) => (
+              <article
+                key={project.id}
+                data-testid={`project-card-${project.id}`}
+                className="flex flex-col overflow-hidden rounded-2xl border border-[#E9E4D8] bg-white shadow-[0_10px_28px_rgba(23,61,50,0.06)]"
+              >
+                <div className="relative overflow-hidden bg-[#E9E4D8]/40">
+                  <img
+                    src={project.src}
+                    width={project.width}
+                    height={project.height}
+                    sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                    alt={project.alt}
+                    loading="lazy"
+                    decoding="async"
+                    className="block h-auto w-full"
+                  />
+                  <span className="absolute left-3 top-3 rounded-full bg-[#242729]/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#FAF9F4]">
+                    {project.placement}
+                  </span>
+                </div>
+
+                <div className="flex flex-1 flex-col p-5">
+                  <h3 className="font-serif text-xl leading-snug text-[#262D27] sm:text-[1.35rem]">
+                    {project.title}
+                  </h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#262D27]/80">
+                    {project.description}
+                  </p>
+                  <div className="mt-4 border-t border-[#E9E4D8] pt-3.5">
+                    <a
+                      href={whatsappUrl(serviceMessage(project.placement))}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-testid={`project-whatsapp-${project.id}`}
+                      className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#9B8265] px-5 text-xs font-semibold text-[#FAF9F4] hover:bg-[#80694F]"
+                    >
+                      <WhatsAppIcon className="h-4 w-4" />
+                      Enquire on WhatsApp
+                    </a>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
       <ProcessSection />
     </>
   );

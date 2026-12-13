@@ -1,8 +1,8 @@
 export const SITE_URL = (process.env.REACT_APP_SITE_URL || "https://royalstonepolishing.in").replace(/\/$/, "");
 
 export const BUSINESS = {
-  name: "Marble Polishing Services",
-  shortName: "Marble Polishing",
+  name: "Royal Polishing Services",
+  shortName: "Royal Polishing",
   category: "Marble and stone polishing services",
   tagline: "Bring Back the Natural Shine",
   phoneDisplay: "7730851757",
@@ -506,3 +506,61 @@ export const BEFORE_AFTER_COMPARISONS = [
 
 export const SERVICE_AREAS_NOTE =
   "Serving residential and commercial stone floors across Hyderabad, Telangana, including Yousufguda, Venkatgiri, Jubilee Hills, Banjara Hills, Madhapur, Gachibowli, Kondapur, Kukatpally, Begumpet, and Secunderabad.";
+
+export const PROJECT_PHOTOS = [
+  {
+    id: "mirror-finish-marble",
+    src: "/images/projects/mirror-finish-marble.jpg",
+    width: 1064,
+    height: 1344,
+    placement: "Mirror Finish / High Gloss Marble Polishing",
+    title: "Mirror Finish High-Gloss Marble Floor",
+    description:
+      "Completed diamond-polished marble floor delivering crisp balcony and ceiling reflections across a spacious living area.",
+    alt: "Mirror-finish high-gloss marble floor reflecting sliding balcony doors after polishing",
+  },
+  {
+    id: "residential-marble-polishing",
+    src: "/images/projects/residential-marble-polishing.jpg",
+    width: 2000,
+    height: 3999,
+    placement: "Residential Marble Polishing",
+    title: "Residential Apartment Marble Polishing",
+    description:
+      "Smooth, uniform shine across a home living room floor with balanced light reflection under recessed ceiling lights.",
+    alt: "Polished residential apartment marble floor with clear window and ceiling light reflections",
+  },
+  {
+    id: "marble-surface-polishing",
+    src: "/images/projects/marble-surface-polishing.jpg",
+    width: 1080,
+    height: 1078,
+    placement: "Marble Surface Polishing",
+    title: "Natural Marble Surface Polishing",
+    description:
+      "Fine surface honing and polishing next to patio glass doors, restoring natural veining and a clean reflective sheen.",
+    alt: "Close-up of freshly polished natural marble floor surface reflecting garden sliding glass door",
+  },
+  {
+    id: "residential-floor-restoration",
+    src: "/images/projects/residential-floor-restoration.jpg",
+    width: 640,
+    height: 1280,
+    placement: "Residential Marble Floor Restoration",
+    title: "Residential Marble Floor Restoration",
+    description:
+      "Multi-stage grinding, honing, and final edge detailing to revive an existing home floor to a deep, even gloss.",
+    alt: "Residential living room marble floor restoration with technician finishing near balcony doors",
+  },
+  {
+    id: "luxury-mirror-floor-polishing",
+    src: "/images/projects/luxury-mirror-floor-polishing.jpg",
+    width: 2000,
+    height: 3999,
+    placement: "Luxury / Mirror Finish Floor Polishing",
+    title: "Luxury Mirror-Finish Living Room Floor",
+    description:
+      "High-clarity mirror-finish marble polishing spanning open living, dining, and kitchen transition areas.",
+    alt: "Luxury mirror-finish marble living room floor polishing with bright natural light reflections",
+  },
+];

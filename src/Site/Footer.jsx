@@ -24,7 +24,7 @@ export default function Footer() {
                 href={BUSINESS.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="WhatsApp Marble Polishing Services"
+                aria-label={`WhatsApp ${BUSINESS.name}`}
                 data-testid="footer-whatsapp-link"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF9F4]/25 text-[#FAF9F4] hover:bg-[#9B8265]"
               >
