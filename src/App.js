@@ -40,7 +40,7 @@ function SiteLayout() {
         desc: `${BUSINESS.name} provides marble, granite, Kota stone, and mosaic polishing and restoration in Hyderabad, Telangana. Call ${BUSINESS.phoneDisplay}.`,
       },
       "/services": {
-        title: `All 18 Stone Polishing Services | ${BUSINESS.name}`,
+        title: `All ${MARBLE_SERVICES.length} Stone Polishing Services | ${BUSINESS.name}`,
         desc: `Explore all ${MARBLE_SERVICES.length} marble, granite, Kota stone, mosaic polishing, grinding, and floor cleaning services in Hyderabad.`,
       },
       "/about": {

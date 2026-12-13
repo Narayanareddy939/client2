@@ -110,7 +110,7 @@ export default function Navbar() {
                     to="/services"
                     className="block border-b border-[#E9E4D8] px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-[#242729] hover:bg-[#E9E4D8]/50"
                   >
-                    View All 18 Services →
+                    View All {MARBLE_SERVICES.length} Services →
                   </Link>
                   {MARBLE_SERVICES.map((service) => (
                     <Link

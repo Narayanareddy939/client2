@@ -64,7 +64,7 @@ export default function ServiceExplorer({
         {showHeading && (
           <div className="mx-auto mb-8 max-w-2xl text-center">
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9B8265] sm:text-xs">
-              Complete 18-Service Catalogue
+              Complete {MARBLE_SERVICES.length}-Service Catalogue
             </p>
             <h2 className="mt-2 font-serif text-3xl text-[#262D27] sm:text-4xl lg:text-5xl">
               Stone Polishing &amp; Restoration Services
