@@ -11,7 +11,7 @@ export const BUSINESS = {
   whatsapp: "917730851757",
   whatsappDisplay: "+91 7730851757",
   whatsappUrl: "https://wa.me/917730851757",
-  email: "royalstonepolishingservies@gmail.com",
+  email: "royalstonepolishingservices@gmail.com",
   addressLines: [
     "H.No. 8-3-229/D/39/1,",
     "Venkatgiri, Yousufguda,",

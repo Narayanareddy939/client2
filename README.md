@@ -6,7 +6,7 @@ Static React brochure and WhatsApp enquiry website for **Royal Stone Polishing S
 - **Name:** Royal Stone Polishing Services
 - **Category:** Marble and stone polishing services
 - **Phone / WhatsApp:** `7730851757` / `https://wa.me/917730851757`
-- **Email:** `royalstonepolishingservies@gmail.com`
+- **Email:** `royalstonepolishingservices@gmail.com`
 - **Address:** H.No. 8-3-229/D/39/1, Venkatgiri, Yousufguda, Hyderabad, Telangana 500045, India
 - **Google Business Profile:** `https://share.google/lEuGlCsgPg1Ru4lvb`
 - **Instagram:** `@srinath.nenavath` (`https://www.instagram.com/srinath.nenavath/`)

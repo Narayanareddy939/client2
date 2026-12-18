@@ -1,7 +1,7 @@
 const { test, expect } = require("@playwright/test");
 
 const EXPECTED_PHONE = "7730851757";
-const EXPECTED_EMAIL = "royalstonepolishingservies@gmail.com";
+const EXPECTED_EMAIL = "royalstonepolishingservices@gmail.com";
 const EXPECTED_INSTAGRAM = "https://www.instagram.com/srinath.nenavath/";
 
 test.describe("Marble Polishing Services — Full Production Suite", () => {
