@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { CheckCircle2, Mail, MapPin, Navigation, Phone } from "lucide-react";
+import { CheckCircle2, Mail, MapPin, Navigation, Phone, Star } from "lucide-react";
 import { toast } from "sonner";
 import { InstagramIcon, WhatsAppIcon } from "./Socialicons";
 import { BUSINESS, MAPS_DIRECTIONS, MARBLE_SERVICES } from "../data/site";
@@ -199,6 +199,17 @@ export default function Contact({ preselectedService = "", prefillNote = "" }) {
                 className="hover:underline"
               >
                 {BUSINESS.instagramHandle}
+              </a>
+            </InfoRow>
+            <InfoRow icon={<Star className="h-5 w-5" />} label="Google Review">
+              <a
+                href={BUSINESS.googleReviewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="contact-review-link"
+                className="hover:underline"
+              >
+                Leave a Google Review
               </a>
             </InfoRow>
           </div>

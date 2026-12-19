@@ -22,6 +22,7 @@ export const BUSINESS = {
 
   instagram: "https://www.instagram.com/royalstonepolishingservices?gwpx=NmpwNHp2bTgyZm02",
   instagramHandle: "@royalstonepolishingservices",
+  googleReviewUrl: "https://g.page/r/CZlhiiCQu61tEBM/review",
 };
 
 const ADDRESS_QUERY = `Royal Stone Polishing Services, ${BUSINESS.fullAddress}`;

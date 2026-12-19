@@ -218,7 +218,7 @@ export function PrivacyPolicyPage() {
           <h2 className="font-serif text-2xl text-[#242729]">3. Cookies, Analytics &amp; Third-Party Links</h2>
           <p>
             This website does not set advertising cookies or tracking pixels. Clicking external links — such as
-            WhatsApp, Google Maps, or Instagram ({BUSINESS.instagramHandle}) — takes you to
+            WhatsApp, Google Maps, Google Reviews, or Instagram ({BUSINESS.instagramHandle}) — takes you to
             third-party platforms governed by their own privacy policies.
           </p>
 

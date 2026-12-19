@@ -1,4 +1,4 @@
-import { ArrowUp, Mail, MapPin, Navigation, Phone } from "lucide-react";
+import { ArrowUp, Mail, MapPin, Navigation, Phone, Star } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Logo } from "./Logo";
 import { InstagramIcon, WhatsAppIcon } from "./Socialicons";
@@ -95,6 +95,15 @@ export default function Footer() {
                 className="inline-flex items-center gap-1 text-[#FAF9F4] underline underline-offset-4"
               >
                 <Navigation className="h-3.5 w-3.5" aria-hidden="true" /> Directions
+              </a>
+              <a
+                href={BUSINESS.googleReviewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="footer-review-link"
+                className="inline-flex items-center gap-1 text-[#FAF9F4] underline underline-offset-4"
+              >
+                <Star className="h-3.5 w-3.5" aria-hidden="true" /> Leave a Review
               </a>
             </div>
             <a

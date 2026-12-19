@@ -9,6 +9,7 @@ Static React brochure and WhatsApp enquiry website for **Royal Stone Polishing S
 - **Email:** `royalstonepolishingservices@gmail.com`
 - **Address:** H.No. 8-3-229/D/39/1, Venkatgiri, Yousufguda, Hyderabad, Telangana 500045, India
 - **Google Business Profile:** `https://share.google/lEuGlCsgPg1Ru4lvb`
+- **Google Review Link:** `https://g.page/r/CZlhiiCQu61tEBM/review`
 - **Instagram:** `@srinath.nenavath` (`https://www.instagram.com/srinath.nenavath/`)
 
 ## Development & Build Scripts

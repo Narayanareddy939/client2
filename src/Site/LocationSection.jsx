@@ -1,4 +1,4 @@
-import { MapPin, Navigation } from "lucide-react";
+import { MapPin, Navigation, Star } from "lucide-react";
 import { BUSINESS, MAPS_DIRECTIONS, MAPS_EMBED_URL, SERVICE_AREAS_NOTE } from "../data/site";
 import { InstagramIcon } from "./Socialicons";
 
@@ -48,6 +48,16 @@ export default function LocationSection() {
               >
                 <Navigation className="h-4 w-4" aria-hidden="true" />
                 Get Directions
+              </a>
+              <a
+                href={BUSINESS.googleReviewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="location-review-link"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#B3A999] bg-[#FAF9F4] px-6 text-sm font-semibold text-[#262D27] hover:border-[#9B8265] hover:text-[#9B8265]"
+              >
+                <Star className="h-4 w-4" aria-hidden="true" />
+                Leave a Google Review
               </a>
               <a
                 href={BUSINESS.instagram}
