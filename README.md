@@ -21,7 +21,7 @@ npx playwright test
 
 ## Environment Variables
 See `.env.example`:
-- `REACT_APP_SITE_URL`: Public HTTPS origin used for canonical URLs (default `https://royalstonepolishing.in`).
+- `REACT_APP_SITE_URL`: Public HTTPS origin used for canonical URLs (default `https://royal.marblepolishingservices.online`).
 - `GENERATE_SOURCEMAP`: Production source maps are disabled by default in `src/craco.config.js`.
 
 ## Deployment (Static Hosting — Zero Backend)

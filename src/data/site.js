@@ -1,8 +1,8 @@
-export const SITE_URL = (process.env.REACT_APP_SITE_URL || "https://royalstonepolishing.in").replace(/\/$/, "");
+export const SITE_URL = (process.env.REACT_APP_SITE_URL || "https://royal.marblepolishingservices.online").replace(/\/$/, "");
 
 export const BUSINESS = {
-  name: "Royal Polishing Services",
-  shortName: "Royal Polishing",
+  name: "Royal Stone Polishing Services",
+  shortName: "Royal Stone",
   category: "Marble and stone polishing services",
   tagline: "Bring Back the Natural Shine",
   phoneDisplay: "7730851757",

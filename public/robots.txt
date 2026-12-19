@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://royalstonepolishing.in/sitemap.xml
+Sitemap: https://royal.marblepolishingservices.online/sitemap.xml

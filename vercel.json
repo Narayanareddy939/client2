@@ -2,7 +2,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "build",
   "rewrites": [
-    { "source": "/((?!static/|images/|robots\\.txt|sitemap\\.xml|favicon\\.ico).*)", "destination": "/index.html" }
+    { "source": "/((?!static/|images/|robots\\.txt|sitemap\\.xml|favicon\\.ico|favicon\\.svg|apple-touch-icon\\.png).*)", "destination": "/index.html" }
   ],
   "headers": [
     {

@@ -33,56 +33,68 @@ function SiteLayout() {
       window.scrollTo({ top: 0, behavior: "instant" });
     }
 
-    const service = MARBLE_SERVICES.find((item) => pathname === `/services/${item.id}`);
+    const normalizedPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
+    const service = MARBLE_SERVICES.find((item) => normalizedPath === `/services/${item.id}`);
     const metaByPath = {
       "/": {
-        title: `${BUSINESS.name} | Marble & Stone Polishing in Hyderabad`,
-        desc: `${BUSINESS.name} provides marble, granite, Kota stone, and mosaic polishing and restoration in Hyderabad, Telangana. Call ${BUSINESS.phoneDisplay}.`,
+        title: `${BUSINESS.name} | Marble, Granite & Floor Polishing in Hyderabad`,
+        desc: `${BUSINESS.name} provides marble polishing, granite polishing, stone restoration, and floor polishing services in Hyderabad, Telangana. Call ${BUSINESS.phoneDisplay}.`,
       },
       "/services": {
-        title: `All ${MARBLE_SERVICES.length} Stone Polishing Services | ${BUSINESS.name}`,
-        desc: `Explore all ${MARBLE_SERVICES.length} marble, granite, Kota stone, mosaic polishing, grinding, and floor cleaning services in Hyderabad.`,
+        title: `All ${MARBLE_SERVICES.length} Marble & Stone Polishing Services in Hyderabad | ${BUSINESS.name}`,
+        desc: `Explore all ${MARBLE_SERVICES.length} marble polishing, granite polishing, stone restoration, Kota stone, and floor polishing services in Hyderabad by ${BUSINESS.name}.`,
       },
       "/about": {
-        title: `About Us | ${BUSINESS.name}`,
-        desc: `Learn about ${BUSINESS.name} in Yousufguda, Hyderabad — stone-appropriate polishing, grinding, and restoration.`,
+        title: `About ${BUSINESS.name} | Stone Restoration in Hyderabad`,
+        desc: `Learn about ${BUSINESS.name} in Yousufguda, Hyderabad — inspection-first marble, granite, Kota stone, and mosaic polishing and restoration.`,
       },
       "/gallery": {
         title: `Our Work & Stone Finishes | ${BUSINESS.name}`,
-        desc: `Browse illustrative marble, granite, Kota stone, and mosaic surface finishes from ${BUSINESS.name} in Hyderabad.`,
+        desc: `View marble polishing, granite polishing, stone restoration, and mirror-finish floor concepts from ${BUSINESS.name} in Hyderabad.`,
       },
       "/contact": {
-        title: `Contact & Free Estimate | ${BUSINESS.name}`,
-        desc: `Request a marble or stone polishing inspection and estimate in Hyderabad. Call ${BUSINESS.phoneDisplay} or enquire via WhatsApp.`,
+        title: `Contact & Free Floor Inspection | ${BUSINESS.name}`,
+        desc: `Book a marble, granite, or floor polishing inspection and estimate in Hyderabad with ${BUSINESS.name}. Call ${BUSINESS.phoneDisplay} or message on WhatsApp.`,
       },
       "/privacy-policy": {
         title: `Privacy Policy | ${BUSINESS.name}`,
-        desc: `Privacy policy for ${BUSINESS.name} explaining how WhatsApp enquiry composition works without server-side storage.`,
+        desc: `Privacy policy for ${BUSINESS.name} explaining how WhatsApp enquiry links work in your browser with no server-side storage.`,
       },
       "/terms": {
         title: `Terms & Conditions | ${BUSINESS.name}`,
-        desc: `Website and service information terms for ${BUSINESS.name}, Hyderabad.`,
+        desc: `Website usage and floor inspection estimate terms for ${BUSINESS.name} in Hyderabad, Telangana.`,
       },
     };
 
+    const isKnownRoute = Boolean(service || metaByPath[normalizedPath]);
     const activeMeta = service
       ? {
           title: `${service.title} in Hyderabad | ${BUSINESS.name}`,
-          desc: `${service.desc} Contact ${BUSINESS.name} at ${BUSINESS.phoneDisplay} for a floor inspection in Hyderabad.`,
+          desc: `${service.desc} Book ${service.title.toLowerCase()} in Hyderabad with ${BUSINESS.name} at ${BUSINESS.phoneDisplay}.`,
         }
-      : metaByPath[pathname] || {
+      : metaByPath[normalizedPath] || {
           title: `Page Not Found | ${BUSINESS.name}`,
-          desc: `Marble and stone polishing services in Hyderabad, Telangana by ${BUSINESS.name}.`,
+          desc: `Marble polishing, granite polishing, stone restoration, and floor polishing services in Hyderabad by ${BUSINESS.name}.`,
         };
 
+    const canonicalUrl = isKnownRoute ? `${SITE_URL}${normalizedPath}` : `${SITE_URL}/`;
+    const setMetaContent = (selector, value) => {
+      const el = document.querySelector(selector);
+      if (el) el.setAttribute("content", value);
+    };
+
     document.title = activeMeta.title;
-    const descTag = document.querySelector('meta[name="description"]');
-    if (descTag) descTag.setAttribute("content", activeMeta.desc);
+    setMetaContent('meta[name="description"]', activeMeta.desc);
+    setMetaContent('meta[name="robots"]', isKnownRoute ? "index, follow" : "noindex, nofollow");
+    setMetaContent('meta[property="og:title"]', activeMeta.title);
+    setMetaContent('meta[property="og:description"]', activeMeta.desc);
+    setMetaContent('meta[property="og:url"]', canonicalUrl);
+    setMetaContent('meta[name="twitter:title"]', activeMeta.title);
+    setMetaContent('meta[name="twitter:description"]', activeMeta.desc);
 
     const canonicalTag = document.querySelector('link[rel="canonical"]');
     if (canonicalTag) {
-      const normalizedPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
-      canonicalTag.setAttribute("href", `${SITE_URL}${normalizedPath}`);
+      canonicalTag.setAttribute("href", canonicalUrl);
     }
   }, [pathname, hash]);
 
